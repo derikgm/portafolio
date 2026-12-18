@@ -1,0 +1,86 @@
+<main class="mx-auto max-w-4xl px-4 py-12">
+  <a
+    routerLink="/"
+    class="text-sm text-texto-tenue transition-colors hover:text-verde"
+  >
+    ← Volver
+  </a>
+
+  <header class="mt-8 flex flex-col items-center text-center">
+    <img
+      src="lampara.svg"
+      alt="Lámpara"
+      class="h-24 w-24 rounded-2xl"
+      width="96"
+      height="96"
+    />
+    <h1 class="mt-6 text-4xl font-semibold text-verde">Lámpara</h1>
+    <p class="mt-3 max-w-xl text-texto-tenue">
+      Aplicación de escritorio para memorizar citas bíblicas en las dos
+      direcciones: del texto a la referencia y de la referencia al texto.
+      Repaso espaciado automático, cartas temáticas y progreso honesto.
+      Local, sin cuentas y sin conexión.
+    </p>
+    <blockquote class="mt-6 max-w-xl border-l-2 border-verde-borde pl-4 text-sm italic text-verde-tenue">
+      «Lámpara es a mis pies tu palabra, y lumbrera a mi camino.» — Salmo 119:105
+    </blockquote>
+  </header>
+
+  <section class="mt-12">
+    <h2 class="text-xl font-semibold text-verde">Características</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2">
+      @for (caracteristica of caracteristicas; track caracteristica.titulo) {
+        <div class="rounded-lg border border-verde-borde bg-verde-superficie p-5">
+          <h3 class="font-semibold text-verde-tenue">
+            {{ caracteristica.titulo }}
+          </h3>
+          <p class="mt-2 text-sm text-texto-tenue">
+            {{ caracteristica.texto }}
+          </p>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="text-xl font-semibold text-verde">Stack</h2>
+    <div class="mt-4 flex flex-wrap gap-2">
+      @for (tecnologia of stack; track tecnologia) {
+        <span
+          class="rounded-full border border-verde-borde px-3 py-1 text-sm text-verde"
+        >
+          {{ tecnologia }}
+        </span>
+      }
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="text-xl font-semibold text-verde">Datos y privacidad</h2>
+    <p class="mt-4 max-w-2xl text-sm text-texto-tenue">
+      La base de datos vive en el directorio de datos de la app, en tu
+      perfil. No se envía nada a ningún servidor. Las copias de seguridad
+      las decides tú: Ajustes → Datos → Exportar. La app nunca crea copias
+      automáticas.
+    </p>
+  </section>
+
+  <div class="mt-12 flex flex-wrap gap-4">
+    <a
+      href="https://github.com/derikgm/Lampara"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="rounded-lg bg-verde px-5 py-2.5 font-medium text-fondo transition-colors hover:bg-verde-hover"
+    >
+      Ver en GitHub ↗
+    </a>
+    <a
+      routerLink="/"
+      class="rounded-lg border border-borde px-5 py-2.5 text-texto transition-colors hover:border-verde hover:text-verde"
+    >
+      ← Volver al portafolio
+    </a>
+  </div>
+
+  <app-resenas [proyecto]="proyecto" tono="verde" />
+</main>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Derik Gonzalez | Portafolio</title>
+    <script>
+      /* Respaldo SPA para GitHub Pages (patrón spa-github-pages):
+         al no haber servidor que reescriba las rutas, cualquier ruta
+         directa cae aquí; se redirige a index.html conservando la ruta. */
+      (function () {
+        var segmentsToKeep = 1; // /portafolio/
+        var l = window.location;
+        l.replace(
+          l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            l.pathname.split('/').slice(0, 1 + segmentsToKeep).join('/') +
+            '/?/' +
+            l.pathname.slice(1).split('/').slice(segmentsToKeep).join('/').replace(/&/g, '~and~') +
+            (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

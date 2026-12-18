@@ -1,0 +1,61 @@
+<section id="resenas" class="scroll-mt-20 py-8">
+  <h2 [class]="tituloClase">Reseñas</h2>
+  <p class="mt-2 text-sm text-texto-tenue">
+    Cuéntanos qué te parecen los proyectos. Se publica como issue en GitHub.
+  </p>
+
+  <form
+    (submit)="enviar($event)"
+    class="mt-6 max-w-xl rounded-lg border border-borde bg-superficie p-6"
+  >
+    @if (!proyecto()) {
+      <label for="resena-proyecto" class="block text-sm font-medium text-texto">
+        Proyecto
+      </label>
+      <select
+        id="resena-proyecto"
+        name="proyecto"
+        class="mt-1 w-full cursor-pointer rounded-md border border-borde bg-fondo px-3 py-2.5 text-sm text-texto focus:border-texto-tenue focus:outline-none"
+      >
+        <option value="General">General</option>
+        @for (p of proyectos; track p.url) {
+          <option [value]="p.nombre">{{ p.nombre }}</option>
+        }
+      </select>
+    }
+
+    <label
+      for="resena-nombre"
+      class="mt-4 block text-sm font-medium text-texto"
+    >
+      Nombre <span class="text-texto-tenue">(opcional)</span>
+    </label>
+    <input
+      id="resena-nombre"
+      name="nombre"
+      type="text"
+      autocomplete="name"
+      placeholder="Anónimo"
+      class="mt-1 w-full rounded-md border border-borde bg-fondo px-3 py-2.5 text-sm text-texto placeholder:text-texto-tenue focus:border-texto-tenue focus:outline-none"
+    />
+
+    <label for="resena-texto" class="mt-4 block text-sm font-medium text-texto">
+      Texto
+    </label>
+    <textarea
+      id="resena-texto"
+      name="texto"
+      required
+      rows="4"
+      placeholder="Escribe tu reseña…"
+      class="mt-1 w-full resize-y rounded-md border border-borde bg-fondo px-3 py-2.5 text-sm text-texto placeholder:text-texto-tenue focus:border-texto-tenue focus:outline-none"
+    ></textarea>
+
+    <button
+      type="submit"
+      [class]="botonClase"
+    >
+      Enviar reseña
+    </button>
+  </form>
+</section>

@@ -1,3 +1,29 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+/* Paleta oscura con rojo fuerte. Animaciones mínimas para no saturar la GPU. */
+@theme {
+  --color-fondo: #0a0a0a;
+  --color-superficie: #141414;
+  --color-texto: #e5e7eb;
+  --color-texto-tenue: #9ca3af;
+  --color-marca: #dc2626;
+  --color-marca-hover: #b91c1c;
+  --color-borde: #262626;
+  /* Verde de Lámpara (tomado del icono del proyecto) para la ruta detalle. */
+  --color-verde: #4ade80;
+  --color-verde-hover: #22c55e;
+  --color-verde-tenue: #86efac;
+  --color-verde-borde: #1f4d3a;
+  --color-verde-superficie: #0d1512;
+  --font-marca: 'Inter', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-marca);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
