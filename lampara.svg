@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Lámpara">
+  <!-- Rounded square, oil lamp and flame. Solid shapes only: the mark has to
+       read at 16 px, so no inner flame and no thin details. -->
+  <rect width="1024" height="1024" rx="224" fill="#1F4D3A" />
+  <path
+    d="M512 228c76 98 122 176 122 242 0 80-54 134-122 134s-122-54-122-134c0-66 46-144 122-242Z"
+    fill="#D3A75C"
+  />
+  <g fill="#F6F1E7">
+    <rect x="496" y="584" width="32" height="60" />
+    <path d="M244 640c54-26 160-38 268-38s214 12 268 38c4 10 0 22-10 32-64 50-158 76-258 76s-194-26-258-76c-10-10-14-22-10-32Z" />
+    <path d="M452 738h120l34 90H418Z" />
+    <path d="M404 828h216c22 0 34 12 34 30s-12 30-34 30H404c-22 0-34-12-34-30s12-30 34-30Z" />
+  </g>
+  <path
+    d="M252 646c-56 6-78 44-56 76 16 24 44 28 66 20"
+    fill="none"
+    stroke="#F6F1E7"
+    stroke-width="26"
+    stroke-linecap="round"
+  />
+</svg>
